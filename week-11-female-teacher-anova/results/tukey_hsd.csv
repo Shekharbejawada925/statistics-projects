@@ -1,0 +1,4 @@
+comparison,mean_difference,ci_lower,ci_upper,p_value_reported
+Pune - Kolhapur,0.1700,0.1542,0.1858,<0.001
+Pune - Nandurbar,0.3169,0.2976,0.3363,<0.001
+Kolhapur - Nandurbar,0.1470,0.1255,0.1684,<0.001
