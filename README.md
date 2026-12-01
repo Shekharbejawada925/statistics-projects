@@ -1,79 +1,45 @@
-# Week 11 — Female Teacher Share Across Three Maharashtra Districts
+# Statistics Projects
 
-**Statistical analysis using one-way ANOVA and UDISE+ 2025–26 school-level data**
+A portfolio of applied statistical analysis projects using Python, focusing on reproducible methods, clear interpretation and responsible reporting.
 
-**Report author:** Bejawada Shekhar (Student ID: 26M1032)  
-**Work described in revised report:** Report preparation, statistical analysis, visualizations and interpretation  
-**Assignment:** Weekly Statistics Assignment, Week 11
+## Featured project
 
-## Research question
+### Week 11 · Female Teacher Share Across Maharashtra Districts
 
-Does the **average share of female teachers per school** differ among Pune, Kolhapur and Nandurbar districts in Maharashtra?
+**Question:** Does the average proportion of female teachers per school differ between Pune, Kolhapur and Nandurbar?
 
-The outcome for each school is `female teachers / total teachers` (a proportion between 0 and 1). The source report uses the Maharashtra UDISE+ 2025–26 school-profile and teacher tables, matched on school pseudocode.
+**Author listed on revised report:** Bejawada Shekhar · Student ID 26M1032  
+**Data:** UDISE+ 2025–26, Maharashtra · **13,173 schools across 3 districts**  
+**Methods:** One-way ANOVA · Welch's ANOVA · Levene's test · Tukey HSD · Monte Carlo simulation
 
-## Data and cleaning
+| District | Schools | Mean female teacher share |
+|:--|--:|--:|
+| Pune | 7,399 | 58.8% |
+| Kolhapur | 3,675 | 41.8% |
+| Nandurbar | 2,099 | 27.1% |
 
-- Source files referenced in the report: `27_prof1.csv` and `27_tch.csv`.
-- Merged records across 36 districts: **108,139 schools**.
-- Nine invalid records were excluded where the total teacher count was zero or the female teacher count exceeded the total.
-- Working analysis: **13,173 schools** in three districts.
-- Tools referenced in the report: **Python, pandas, SciPy, Matplotlib and Jupyter Notebook / Colab**.
+**Key finding:** Full-data ANOVA **F(2, 13,170) = 853.78, p < 0.001**; effect size **η² = 0.115**, equivalent to 11.5% of observed school-level variance associated with district differences. Every pairwise Tukey comparison is significant.
 
-| District | Schools | Mean female teacher share | SD | Median |
-|---|---:|---:|---:|---:|
-| Pune | 7,399 | 0.588 | 0.346 | 0.600 |
-| Kolhapur | 3,675 | 0.418 | 0.334 | 0.400 |
-| Nandurbar | 2,099 | 0.271 | 0.289 | 0.222 |
+**Interpretation:** Districts differ in their recorded school-level female teacher shares. This is an observational comparison, not evidence that district itself causes the differences.
 
-## Statistical approach
+### Documentation
 
-1. Descriptive analysis and visualization of school-level female teacher share.
-2. **Manual one-way ANOVA** on a random sample of 10 schools per district (30 total), verified with `scipy.stats.f_oneway`.
-3. **One-way ANOVA on all 13,173 schools**.
-4. Variance diagnostics, including **Levene's test**.
-5. **Welch's ANOVA** as a robustness check for unequal variances.
-6. **Tukey HSD** pairwise comparisons.
-7. Null-hypothesis simulations illustrating Type I errors.
+- [Full project overview and methodology](week-11-female-teacher-anova/README.md)
+- [Results in CSV format](week-11-female-teacher-anova/results/district_summary.csv)
+- [Reported statistical test results](week-11-female-teacher-anova/results/statistical_tests.csv)
 
-**Null hypothesis:** The three district mean female teacher shares are equal.  
-**Alternative hypothesis:** At least one district mean differs.
+> **Source and reproducibility:** The summaries here are transcribed from the provided 15-page assignment report. The underlying CSV datasets and original notebook were not supplied, so this repository does not claim to independently reproduce the reported calculations. The PDF report has not been transferred into GitHub yet.
 
-## Main results
+## Tools and concepts
 
-| Analysis | Reported result |
-|---|---|
-| 30-school ANOVA | F(2, 27) = 7.253, p = 0.003; eta-squared = 0.35 |
-| Full-data ANOVA | F(2, 13,170) = 853.78, p < 0.001 |
-| Full-data effect size | eta-squared = 0.115 |
-| Welch's ANOVA | F(2, 5,644.6) = 971.63, p < 0.001 |
-| Levene's test | W = 69.82, p = 6.87 × 10^-31 |
-| Type I error simulation | 4.3% false positives in 2,000 trials |
+Python 3, pandas, SciPy, Matplotlib, Jupyter Notebook / Colab, hypothesis testing, statistical assumptions, effect sizes, pairwise comparisons and simulated Type I error rates.
 
-### Pairwise comparisons (Tukey HSD)
+## AI assistance disclosure
 
-| Comparison | Mean difference | 95% confidence interval | p-value |
-|---|---:|---|---|
-| Pune − Kolhapur | 0.1700 | [0.1542, 0.1858] | < 0.001 |
-| Pune − Nandurbar | 0.3169 | [0.2976, 0.3363] | < 0.001 |
-| Kolhapur − Nandurbar | 0.1470 | [0.1255, 0.1684] | < 0.001 |
+The original report states that its notebook was drafted with Claude assistance and revised, and its written insights were refined using AI. This repository summary was prepared with ChatGPT assistance from the supplied report.
 
-The report concludes that **all three district pairs differ significantly**. In the full data, district explains approximately **11.5% of the observed variation** in female teacher share; much of the variation remains between schools within each district.
+## Attribution
 
-## Interpretation and limitations
+**Bejawada Shekhar** · Week 11 Statistics Assignment
 
-Pune has the highest school-level average female teacher share, followed by Kolhapur and Nandurbar. The comparison is **observational**, not causal. Rural–urban composition, school level, enrollment and other characteristics may contribute to the differences, and were not controlled for in the reported ANOVA.
-
-The 30-school sample produces a larger effect-size estimate than the full data, reinforcing the importance of sampling variability and effect size rather than significance alone.
-
-## Repository materials
-
-This repository contains a documented summary of the Week 11 statistics report. **The revised 15-page PDF is not yet uploaded to GitHub**; it is available from the associated ChatGPT conversation. Raw UDISE+ CSV data and the original Jupyter notebook were not provided for publication, so the reported statistics have not been rerun independently.
-
-## Attribution and AI disclosure
-
-The revised report names **Bejawada Shekhar** as report author and describes report preparation, statistical analysis, visualizations and interpretation. The submitted report states that its analysis notebook was drafted with Claude AI assistance and later reviewed and revised; report insights were also refined using AI. This page retains that disclosure rather than implying the computations were independently reproduced here.
-
-## Source
-
-*Weekly Statistics Assignment — Does the Average Share of Female Teachers Differ Across Pune, Kolhapur and Nandurbar?*, UDISE+ 2025–26, Maharashtra (15-page user-supplied report).
+**Note:** Names and contribution wording in this portfolio reflect the subsequently revised report. The original uploaded document listed multiple team contributors; authorship of the original analysis has not been independently verified.
