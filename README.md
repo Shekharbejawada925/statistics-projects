@@ -24,11 +24,12 @@ A portfolio of applied statistical analysis projects using Python, focusing on r
 
 ### Documentation
 
+- **[Read the full 15-page PDF](Week_11_ANOVA_Bejawada_Shekhar_Final.pdf)**
 - [Full project overview and methodology](week-11-female-teacher-anova/README.md)
 - [Results in CSV format](week-11-female-teacher-anova/results/district_summary.csv)
 - [Reported statistical test results](week-11-female-teacher-anova/results/statistical_tests.csv)
 
-> **Source and reproducibility:** The summaries here are transcribed from the provided 15-page assignment report. The underlying CSV datasets and original notebook were not supplied, so this repository does not claim to independently reproduce the reported calculations. The PDF report has not been transferred into GitHub yet.
+> **Source and reproducibility:** The full PDF report is available above. Summaries are transcribed from the supplied report; the underlying CSV datasets and original notebook were not supplied, so calculations have not been independently reproduced.
 
 ## Tools and concepts
 
