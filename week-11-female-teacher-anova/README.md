@@ -83,7 +83,7 @@ All three pairwise confidence intervals exclude zero.
 - [District summary data](results/district_summary.csv)
 - [Statistical test summary](results/statistical_tests.csv)
 - [Pairwise Tukey HSD results](results/tukey_hsd.csv)
-- `Week_11_ANOVA_Bejawada_Shekhar_Final.pdf`: revised PDF intended for inclusion; **not yet uploaded**.
+- [Full revised 15-page PDF report](../Week_11_ANOVA_Bejawada_Shekhar_Final.pdf) — uploaded and available in this repository.
 - Source CSV files and Jupyter notebook: not provided.
 
 ## Provenance and disclosure
