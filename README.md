@@ -31,6 +31,10 @@ A portfolio of applied statistical analysis projects using Python, focusing on r
 
 > **Source and reproducibility:** The full PDF report is available above. Summaries are transcribed from the supplied report; the underlying CSV datasets and original notebook were not supplied, so calculations have not been independently reproduced.
 
+## Week 10 · School Staffing and Grants
+
+A UDISE+ case study comparing teacher headcounts and government-school grant amounts in Uttar Pradesh and Maharashtra. [View the project, reported results and Python workflow](week-10-school-staffing-and-grants/README.md).
+
 ## Tools and concepts
 
 Python 3, pandas, SciPy, Matplotlib, Jupyter Notebook / Colab, hypothesis testing, statistical assumptions, effect sizes, pairwise comparisons and simulated Type I error rates.
