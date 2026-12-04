@@ -35,6 +35,10 @@ A portfolio of applied statistical analysis projects using Python, focusing on r
 
 A UDISE+ case study comparing teacher headcounts and government-school grant amounts in Uttar Pradesh and Maharashtra. [View the project, reported results and Python workflow](week-10-school-staffing-and-grants/README.md).
 
+## Week 5 · Sampling Variability in School Resource Analysis
+
+An applied case study of enrollment, teacher headcount and grant expenditure in Maharashtra. Compares reported Pearson correlation ranges for samples of 5, 10 and 20 schools, with a visual summary, machine-readable results and a Python summary utility. [Explore the Week 5 project](week-05-sampling-variability/README.md).
+
 ## Tools and concepts
 
 Python 3, pandas, SciPy, Matplotlib, Jupyter Notebook / Colab, hypothesis testing, statistical assumptions, effect sizes, pairwise comparisons and simulated Type I error rates.
