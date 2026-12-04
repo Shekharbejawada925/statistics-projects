@@ -1,0 +1,4 @@
+sample_size,pearson_r_min,pearson_r_max
+5,0.332,0.999
+10,0.780,0.995
+20,0.703,0.982
