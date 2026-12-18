@@ -2,9 +2,15 @@
 
 A portfolio of applied statistical analysis projects using Python, focusing on reproducible methods, clear interpretation and responsible reporting.
 
-## Featured project
+## Featured analysis · Teacher staffing and computer training
 
-### Week 11 · Female Teacher Share Across Maharashtra Districts
+[**Explore the case study**](teacher-training/) · [Original report](teacher-training/report.pdf) · [Python analysis](teacher-training/analysis.py) · [Tests](teacher-training/test_analysis.py)
+
+How much does the relationship between staffing and computer training depend on which schools are included? Across **108,130 staffed schools** in Maharashtra, Pearson’s r was **0.9112**. Applying upper limits to both counts reduced it to **0.7784** across **102,797 schools**. The study also examines how reliably smaller samples capture that relationship.
+
+[![Correlation before and after trimming and the spread of sample correlations by sample size](teacher-training/findings.png)](teacher-training/)
+
+## Week 11 · Female Teacher Share Across Maharashtra Districts
 
 **Question:** Does the average proportion of female teachers per school differ between Pune, Kolhapur and Nandurbar?
 
@@ -43,11 +49,11 @@ An applied case study of enrollment, teacher headcount and grant expenditure in 
 
 Python 3, pandas, SciPy, Matplotlib, Jupyter Notebook / Colab, hypothesis testing, statistical assumptions, effect sizes, pairwise comparisons and simulated Type I error rates.
 
-## AI assistance disclosure
+## Week 11 AI assistance disclosure
 
 The original report states that its notebook was drafted with Claude assistance and revised, and its written insights were refined using AI. This repository summary was prepared with ChatGPT assistance from the supplied report.
 
-## Attribution
+## Week 11 attribution
 
 **Bejawada Shekhar** · Week 11 Statistics Assignment
 
