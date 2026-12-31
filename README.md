@@ -6,11 +6,11 @@ I use Python to study how sampling, data cleaning and school context affect conc
 
 ## Featured study · What can five schools tell us?
 
-[**Explore the case study**](week-05-sampling-variability/) · [Three-page PDF](week-05-sampling-variability/report.pdf) · [Python analysis](week-05-sampling-variability/summarize.py) · [Tests](week-05-sampling-variability/test_summarize.py)
+[**Explore the case study**](sampling-variability/) · [Three-page PDF](sampling-variability/report.pdf) · [Python analysis](sampling-variability/summarize.py) · [Tests](sampling-variability/test_summarize.py)
 
 In Maharashtra, the observed correlation between enrollment and staffing ranged from **0.332 to 0.999** across ten samples of just five schools. I compared 30 sample estimates and checked how much the range changed when I removed one sample at a time. The study also examines why grant access and average grant amounts tell different stories.
 
-[![Enrollment and teacher count across 30 samples of Maharashtra schools](week-05-sampling-variability/correlation-ranges.svg)](week-05-sampling-variability/)
+[![Enrollment and teacher count across 30 samples of Maharashtra schools](sampling-variability/correlation-ranges.svg)](sampling-variability/)
 
 ## Teacher staffing and computer training
 
@@ -20,7 +20,7 @@ How much does the relationship between staffing and computer training depend on 
 
 [![Correlation before and after trimming and the spread of sample correlations by sample size](teacher-training/findings.png)](teacher-training/)
 
-## Week 11 · Female Teacher Share Across Maharashtra Districts
+## Female teacher share across Maharashtra districts
 
 **Question:** Does the average proportion of female teachers per school differ between Pune, Kolhapur and Nandurbar?
 
@@ -40,27 +40,27 @@ How much does the relationship between staffing and computer training depend on 
 
 ### Documentation
 
-- **[Read the full 15-page PDF](Week_11_ANOVA_Bejawada_Shekhar_Final.pdf)**
-- [Full project overview and methodology](week-11-female-teacher-anova/README.md)
-- [Results in CSV format](week-11-female-teacher-anova/results/district_summary.csv)
-- [Reported statistical test results](week-11-female-teacher-anova/results/statistical_tests.csv)
+- **[Read the full 15-page PDF](female-teacher-anova/report.pdf)**
+- [Full project overview and methodology](female-teacher-anova/README.md)
+- [Results in CSV format](female-teacher-anova/results/district_summary.csv)
+- [Reported statistical test results](female-teacher-anova/results/statistical_tests.csv)
 
 > **Source and reproducibility:** The full PDF report is available above. Summaries are transcribed from the supplied report; the underlying CSV datasets and original notebook were not supplied, so calculations have not been independently reproduced.
 
-## Week 10 · School Staffing and Grants
+## School staffing and grants in Uttar Pradesh and Maharashtra
 
-A UDISE+ case study comparing teacher headcounts and government-school grant amounts in Uttar Pradesh and Maharashtra. [View the project, reported results and Python workflow](week-10-school-staffing-and-grants/README.md).
+A UDISE+ case study comparing teacher headcounts and government-school grant amounts in Uttar Pradesh and Maharashtra. [View the project, reported results and Python workflow](school-staffing-and-grants/README.md).
 
 ## Tools and concepts
 
 Python 3, pandas, SciPy, Matplotlib, Jupyter Notebook / Colab, hypothesis testing, statistical assumptions, effect sizes, pairwise comparisons and simulated Type I error rates.
 
-## Week 11 AI assistance disclosure
+## AI assistance for the district ANOVA study
 
 The original report states that its notebook was drafted with Claude assistance and revised, and its written insights were refined using AI. This repository summary was prepared with ChatGPT assistance from the supplied report.
 
-## Week 11 attribution
+## District ANOVA study attribution
 
-**Bejawada Shekhar** · Week 11 Statistics Assignment
+**Bejawada Shekhar** · Female teacher share across Maharashtra districts
 
 **Note:** Names and contribution wording in this portfolio reflect the subsequently revised report. The original uploaded document listed multiple team contributors; authorship of the original analysis has not been independently verified.

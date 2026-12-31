@@ -36,7 +36,7 @@ Use Python 3.10 or newer. The scripts use only the standard library.
 
 ```bash
 git clone https://github.com/Shekharbejawada925/statistics-projects.git
-cd statistics-projects/week-05-sampling-variability
+cd statistics-projects/sampling-variability
 python3 summarize.py
 python3 figures.py
 python3 -m unittest -v
@@ -46,7 +46,7 @@ The first command after setup prints the summaries and sensitivity checks. The [
 
 ## Data and methods
 
-The original Week 5 team report (3 September 2026) describes matching enrollment and teacher records by school ID and excluding missing or nonpositive counts. This analysis starts with its published summaries. All three CSVs contain aggregate values.
+The original team report (3 September 2026) describes matching enrollment and teacher records by school ID and excluding missing or nonpositive counts. This analysis starts with its published summaries. All three CSVs contain aggregate values.
 
 | Input | Original source | What the code uses |
 |---|---|---|

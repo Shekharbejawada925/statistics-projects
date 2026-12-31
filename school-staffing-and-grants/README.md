@@ -1,6 +1,6 @@
 # School Staffing and Grants in Uttar Pradesh and Maharashtra
 
-**Portfolio contact:** Bejawada Shekhar · **Coursework:** Week 10 Statistics
+**Bejawada Shekhar** · Applied statistics · UDISE+
 
 This case study compares school-level staffing and government-school grants in UDISE+ records for Uttar Pradesh and Maharashtra. It also examines how statistical conclusions change when the analysis uses 10 schools per group instead of the full set of eligible records.
 
@@ -40,4 +40,4 @@ Use the files `09_prof1.csv`, `09_tch.csv`, `09_prof2.csv`, `27_prof1.csv`, `27_
 
 ## Project record
 
-This portfolio case study is adapted from a collaborative Week 10 coursework report. Bejawada Shekhar reviewed the report. The portfolio summary and standalone script were prepared with ChatGPT assistance.
+This portfolio case study is adapted from a collaborative statistics report. Bejawada Shekhar reviewed the report. The portfolio summary and standalone script were prepared with ChatGPT assistance.

@@ -1,11 +1,10 @@
-# Week 11: One-Way ANOVA of Female Teacher Share
+# Female teacher share across Maharashtra districts
 
 **Does the average share of female teachers differ across Pune, Kolhapur and Nandurbar?**
 
 | Field | Details |
 |---|---|
 | Report author (revised PDF) | Bejawada Shekhar |
-| Student ID | 26M1032 |
 | Report scope | Statistical analysis, report preparation, visualizations and interpretation |
 | Source | Maharashtra UDISE+ 2025–26 school profile and teacher data |
 | Software | Python 3, pandas, SciPy, Matplotlib, Jupyter |
@@ -83,7 +82,7 @@ All three pairwise confidence intervals exclude zero.
 - [District summary data](results/district_summary.csv)
 - [Statistical test summary](results/statistical_tests.csv)
 - [Pairwise Tukey HSD results](results/tukey_hsd.csv)
-- [Full revised 15-page PDF report](../Week_11_ANOVA_Bejawada_Shekhar_Final.pdf) — uploaded and available in this repository.
+- [Full revised 15-page PDF report](report.pdf) — uploaded and available in this repository.
 - Source CSV files and Jupyter notebook: not provided.
 
 ## Provenance and disclosure
