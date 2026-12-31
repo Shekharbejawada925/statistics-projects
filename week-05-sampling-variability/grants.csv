@@ -1,0 +1,5 @@
+size_group,enrollment_label,received_pct,spent_pct,mean_received_inr_among_users,mean_spent_inr_among_users
+Small,<100,67,66,18490,18000
+Medium,100-300,35,35,82433,74895
+Large,300-500,15,14,632633,574870
+Very large,500+,10,9,1356835,1292270

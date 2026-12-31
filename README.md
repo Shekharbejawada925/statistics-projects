@@ -1,8 +1,18 @@
-# Statistics Projects
+# Applied statistics in education
 
-A portfolio of applied statistical analysis projects using Python, focusing on reproducible methods, clear interpretation and responsible reporting.
+**Bejawada Shekhar** · M.Tech in Educational Technology, IIT Bombay
 
-## Featured analysis · Teacher staffing and computer training
+I use Python to study how sampling, data cleaning and school context affect conclusions about education. Each case study links its findings to the evidence behind them.
+
+## Featured study · What can five schools tell us?
+
+[**Explore the case study**](week-05-sampling-variability/) · [Three-page PDF](week-05-sampling-variability/report.pdf) · [Python analysis](week-05-sampling-variability/summarize.py) · [Tests](week-05-sampling-variability/test_summarize.py)
+
+In Maharashtra, the observed correlation between enrollment and staffing ranged from **0.332 to 0.999** across ten samples of just five schools. I compared 30 sample estimates and checked how much the range changed when I removed one sample at a time. The study also examines why grant access and average grant amounts tell different stories.
+
+[![Enrollment and teacher count across 30 samples of Maharashtra schools](week-05-sampling-variability/correlation-ranges.svg)](week-05-sampling-variability/)
+
+## Teacher staffing and computer training
 
 [**Explore the case study**](teacher-training/) · [Original report](teacher-training/report.pdf) · [Python analysis](teacher-training/analysis.py) · [Tests](teacher-training/test_analysis.py)
 
@@ -14,7 +24,7 @@ How much does the relationship between staffing and computer training depend on 
 
 **Question:** Does the average proportion of female teachers per school differ between Pune, Kolhapur and Nandurbar?
 
-**Author listed on revised report:** Bejawada Shekhar · Student ID 26M1032  
+**Author listed on revised report:** Bejawada Shekhar  
 **Data:** UDISE+ 2025–26, Maharashtra · **13,173 schools across 3 districts**  
 **Methods:** One-way ANOVA · Welch's ANOVA · Levene's test · Tukey HSD · Monte Carlo simulation
 
@@ -40,10 +50,6 @@ How much does the relationship between staffing and computer training depend on 
 ## Week 10 · School Staffing and Grants
 
 A UDISE+ case study comparing teacher headcounts and government-school grant amounts in Uttar Pradesh and Maharashtra. [View the project, reported results and Python workflow](week-10-school-staffing-and-grants/README.md).
-
-## Week 5 · Sampling Variability in School Resource Analysis
-
-An applied case study of enrollment, teacher headcount and grant expenditure in Maharashtra. Compares reported Pearson correlation ranges for samples of 5, 10 and 20 schools, with a visual summary, machine-readable results and a Python summary utility. [Explore the Week 5 project](week-05-sampling-variability/README.md).
 
 ## Tools and concepts
 

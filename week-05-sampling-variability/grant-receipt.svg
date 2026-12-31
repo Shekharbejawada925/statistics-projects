@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-labelledby="title desc">
+<title id="title">Grant receipt by enrollment</title>
+<desc id="desc">The share receiving grants falls from 67% to 10% as grant amounts among users rise from INR 18,490 to INR 1,356,835.</desc>
+<rect width="100%" height="100%" fill="#F4F8F9"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="42" fill="#122D43" font-size="27" font-weight="700" text-anchor="start">Who received a grant, and how much?</text>
+<text x="30" y="88" fill="#455E70" font-size="18" font-weight="700" text-anchor="start">Students</text>
+<text x="205" y="88" fill="#00786E" font-size="18" font-weight="700" text-anchor="start">Schools receiving a grant</text>
+<text x="570" y="88" fill="#BB4822" font-size="18" font-weight="700" text-anchor="start">Mean received by grant users (INR)</text>
+<text x="30" y="134" fill="#122D43" font-size="20" font-weight="700" text-anchor="start">&lt;100</text>
+<line x1="205" y1="128" x2="441" y2="128" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="205" y1="128" x2="363.12" y2="128" stroke="#00786E" stroke-width="12"/>
+<text x="503" y="134" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">67%</text>
+<line x1="570" y1="128" x2="820" y2="128" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="570" y1="128" x2="573.08" y2="128" stroke="#BB4822" stroke-width="12"/>
+<text x="965" y="134" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">18,490</text>
+<text x="30" y="183" fill="#122D43" font-size="20" font-weight="700" text-anchor="start">100-300</text>
+<line x1="205" y1="177" x2="441" y2="177" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="205" y1="177" x2="287.6" y2="177" stroke="#00786E" stroke-width="12"/>
+<text x="503" y="183" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">35%</text>
+<line x1="570" y1="177" x2="820" y2="177" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="570" y1="177" x2="583.74" y2="177" stroke="#BB4822" stroke-width="12"/>
+<text x="965" y="183" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">82,433</text>
+<text x="30" y="232" fill="#122D43" font-size="20" font-weight="700" text-anchor="start">300-500</text>
+<line x1="205" y1="226" x2="441" y2="226" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="205" y1="226" x2="240.4" y2="226" stroke="#00786E" stroke-width="12"/>
+<text x="503" y="232" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">15%</text>
+<line x1="570" y1="226" x2="820" y2="226" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="570" y1="226" x2="675.44" y2="226" stroke="#BB4822" stroke-width="12"/>
+<text x="965" y="232" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">632,633</text>
+<text x="30" y="281" fill="#122D43" font-size="20" font-weight="700" text-anchor="start">500+</text>
+<line x1="205" y1="275" x2="441" y2="275" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="205" y1="275" x2="228.6" y2="275" stroke="#00786E" stroke-width="12"/>
+<text x="503" y="281" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">10%</text>
+<line x1="570" y1="275" x2="820" y2="275" stroke="#DBE5E8" stroke-width="12"/>
+<line x1="570" y1="275" x2="796.14" y2="275" stroke="#BB4822" stroke-width="12"/>
+<text x="965" y="281" fill="#122D43" font-size="20" font-weight="700" text-anchor="end">1,356,835</text>
+<text x="30" y="328" fill="#455E70" font-size="17" font-weight="400" text-anchor="start">Source  /  Figure 3. Bars start at zero and span 100% on the left and INR 1,500,000 on the right.</text>
+</g>
+</svg>

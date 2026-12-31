@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340"><rect width="820" height="340" rx="12" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#14283d"><text x="35" y="42" font-size="24" font-weight="bold">Enrollment vs. teacher count</text><text x="35" y="69" font-size="15">Reported Pearson correlation ranges by sample size</text><g stroke="#cbd5e1" stroke-width="1"><path d="M135 90V250"/><path d="M261 90V250"/><path d="M387 90V250"/><path d="M513 90V250"/><path d="M639 90V250"/><path d="M765 90V250"/></g><text x="35" y="128" font-size="16">n = 5</text><line x1="344.16" x2="764.37" y1="123" y2="123" stroke="#087e8b" stroke-width="9" stroke-linecap="round"/><text x="336.16" y="110" text-anchor="end" font-size="13">0.332</text><text x="764.37" y="110" text-anchor="end" font-size="13">0.999</text><text x="35" y="181" font-size="16">n = 10</text><line x1="626.4000000000001" x2="761.85" y1="176" y2="176" stroke="#087e8b" stroke-width="9" stroke-linecap="round"/><text x="618.4000000000001" y="163" text-anchor="end" font-size="13">0.780</text><text x="761.85" y="163" text-anchor="end" font-size="13">0.995</text><text x="35" y="234" font-size="16">n = 20</text><line x1="577.89" x2="753.66" y1="229" y2="229" stroke="#087e8b" stroke-width="9" stroke-linecap="round"/><text x="569.89" y="216" text-anchor="end" font-size="13">0.703</text><text x="753.66" y="216" text-anchor="end" font-size="13">0.982</text><text x="135" y="275" text-anchor="middle" font-size="13">0.0</text><text x="261" y="275" text-anchor="middle" font-size="13">0.2</text><text x="387" y="275" text-anchor="middle" font-size="13">0.4</text><text x="513" y="275" text-anchor="middle" font-size="13">0.6</text><text x="639" y="275" text-anchor="middle" font-size="13">0.8</text><text x="765" y="275" text-anchor="middle" font-size="13">1.0</text><text x="450" y="300" text-anchor="middle" font-size="14">Pearson r</text><text x="35" y="324" font-size="12">Source: Week 5 report, Table 5. Ranges are not confidence intervals.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="414" viewBox="0 0 1000 414" role="img" aria-labelledby="title desc">
+<title id="title">Enrollment and teacher count across 30 samples</title>
+<desc id="desc">Each dot is one rounded Pearson r. The five-school samples have the widest range. Columns show the median and range width.</desc>
+<rect width="100%" height="100%" fill="#F4F8F9"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="42" fill="#122D43" font-size="27" font-weight="700" text-anchor="start">Enrollment and teacher count</text>
+<text x="30" y="72" fill="#455E70" font-size="19" font-weight="400" text-anchor="start">Each dot shows one sample. Stacked dots have similar or equal values.</text>
+<text x="30" y="117" fill="#455E70" font-size="18" font-weight="700" text-anchor="start">Schools</text>
+<text x="136" y="117" fill="#455E70" font-size="18" font-weight="700" text-anchor="start">Pearson correlation</text>
+<text x="840" y="117" fill="#455E70" font-size="18" font-weight="700" text-anchor="end">Median</text>
+<text x="953" y="117" fill="#455E70" font-size="18" font-weight="700" text-anchor="end">Width</text>
+<line x1="136" y1="136" x2="136" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="136" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.3</text>
+<line x1="221" y1="136" x2="221" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="221" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.4</text>
+<line x1="306" y1="136" x2="306" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="306" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="391" y1="136" x2="391" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="391" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.6</text>
+<line x1="476" y1="136" x2="476" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="476" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.7</text>
+<line x1="561" y1="136" x2="561" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="561" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.8</text>
+<line x1="646" y1="136" x2="646" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="646" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">0.9</text>
+<line x1="731" y1="136" x2="731" y2="335" stroke="#D2E1E6" stroke-width="1"/>
+<text x="731" y="359" fill="#455E70" font-size="17" font-weight="400" text-anchor="middle">1.0</text>
+<text x="32" y="176" fill="#122D43" font-size="22" font-weight="700" text-anchor="start">5</text>
+<line x1="161.5" y1="169" x2="731.0" y2="169" stroke="#9ACAC4" stroke-width="3"/>
+<circle cx="714.0" cy="169" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 1, r = 0.98</title></circle>
+<circle cx="535.5" cy="169" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 2, r = 0.77</title></circle>
+<circle cx="714.0" cy="153" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 3, r = 0.98</title></circle>
+<circle cx="161.5" cy="169" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 4, r = 0.33</title></circle>
+<circle cx="714.0" cy="185" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 5, r = 0.98</title></circle>
+<circle cx="722.5" cy="137" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 6, r = 0.99</title></circle>
+<circle cx="731.0" cy="169" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 7, r = 1.00</title></circle>
+<circle cx="714.0" cy="201" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 8, r = 0.98</title></circle>
+<circle cx="680.0" cy="169" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 9, r = 0.94</title></circle>
+<circle cx="629.0" cy="169" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 10, r = 0.88</title></circle>
+<text x="840" y="176" fill="#122D43" font-size="22" font-weight="700" text-anchor="end">0.98</text>
+<text x="953" y="176" fill="#BB4822" font-size="22" font-weight="700" text-anchor="end">0.667</text>
+<text x="32" y="250" fill="#122D43" font-size="22" font-weight="700" text-anchor="start">10</text>
+<line x1="544.0" y1="243" x2="722.5" y2="243" stroke="#9ACAC4" stroke-width="3"/>
+<circle cx="705.5" cy="243" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 1, r = 0.97</title></circle>
+<circle cx="722.5" cy="243" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 2, r = 0.99</title></circle>
+<circle cx="722.5" cy="227" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 3, r = 0.99</title></circle>
+<circle cx="697.0" cy="227" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 4, r = 0.96</title></circle>
+<circle cx="714.0" cy="259" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 5, r = 0.98</title></circle>
+<circle cx="680.0" cy="243" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 6, r = 0.94</title></circle>
+<circle cx="544.0" cy="243" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 7, r = 0.78</title></circle>
+<circle cx="671.5" cy="227" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 8, r = 0.93</title></circle>
+<circle cx="544.0" cy="227" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 9, r = 0.78</title></circle>
+<circle cx="680.0" cy="259" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 10, r = 0.94</title></circle>
+<text x="840" y="250" fill="#122D43" font-size="22" font-weight="700" text-anchor="end">0.95</text>
+<text x="953" y="250" fill="#BB4822" font-size="22" font-weight="700" text-anchor="end">0.215</text>
+<text x="32" y="324" fill="#122D43" font-size="22" font-weight="700" text-anchor="start">20</text>
+<line x1="476.0" y1="317" x2="714.0" y2="317" stroke="#9ACAC4" stroke-width="3"/>
+<circle cx="705.5" cy="317" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 1, r = 0.97</title></circle>
+<circle cx="671.5" cy="317" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 2, r = 0.93</title></circle>
+<circle cx="714.0" cy="301" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 3, r = 0.98</title></circle>
+<circle cx="603.5" cy="317" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 4, r = 0.85</title></circle>
+<circle cx="654.5" cy="317" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 5, r = 0.91</title></circle>
+<circle cx="603.5" cy="301" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 6, r = 0.85</title></circle>
+<circle cx="671.5" cy="301" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 7, r = 0.93</title></circle>
+<circle cx="714.0" cy="333" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 8, r = 0.98</title></circle>
+<circle cx="680.0" cy="333" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 9, r = 0.94</title></circle>
+<circle cx="476.0" cy="317" r="7" fill="#00786E" stroke="white" stroke-width="1.2"><title>Sample 10, r = 0.70</title></circle>
+<text x="840" y="324" fill="#122D43" font-size="22" font-weight="700" text-anchor="end">0.93</text>
+<text x="953" y="324" fill="#BB4822" font-size="22" font-weight="700" text-anchor="end">0.279</text>
+<text x="30" y="395" fill="#455E70" font-size="17" font-weight="400" text-anchor="start">Dots and medians use Figure 1 labels. Widths use the more precise endpoints in Table 5.</text>
+</g>
+</svg>

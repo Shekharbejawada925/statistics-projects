@@ -1,48 +1,65 @@
-# Sampling Variability in School Resource Analysis
+# What can five schools tell us?
 
-**Portfolio case study | Bejawada Shekhar | Week 05**
+**Bejawada Shekhar** · Applied statistics · UDISE Maharashtra
 
-![Python](https://img.shields.io/badge/Python-Statistics-blue) ![Data](https://img.shields.io/badge/Data-UDISE%2B-teal) ![Status](https://img.shields.io/badge/Results-Report%20derived-lightgrey)
+[Read the three-page case study](report.pdf) · [Python analysis](summarize.py) · [Sample data](sample_correlations.csv) · [Tests](test_summarize.py)
 
-## Executive summary
+In one sample of five schools, the correlation between enrollment and teacher count was **0.999**. In another, it was **0.332**. A district planner looking at either result alone would miss how much the choice of schools matters.
 
-How sensitive are school-resource statistics to sample size? This case study examines enrollment, teacher headcount and grant expenditure in Maharashtra using samples of 5, 10 and 20 schools. It highlights the risk of making resource-allocation decisions from small samples.
+I compared 30 reported samples, checked how sensitive each range was to a single draw, and examined whether larger schools were more likely to receive grants.
 
-## Reported results
+![Pearson correlations in 30 samples. The five-school samples have the highest median and widest range.](correlation-ranges.svg)
 
-| Sample size | Minimum Pearson r | Maximum Pearson r | Range width |
-|---:|---:|---:|---:|
-| 5 | 0.332 | 0.999 | 0.667 |
-| 10 | 0.780 | 0.995 | 0.215 |
-| 20 | 0.703 | 0.982 | 0.279 |
+## How much did the estimate change?
 
-All reported enrollment–teacher correlations are positive. Samples of 10 and 20 had narrower observed ranges than samples of 5, but the improvement was not monotonic.
+| Schools per sample | Samples | Pearson r, min to max | Range width | Median r | Median Spearman ρ |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 10 | 0.332 to 0.999 | 0.667 | 0.98 | 0.88 |
+| 10 | 10 | 0.780 to 0.995 | 0.215 | 0.95 | 0.88 |
+| 20 | 10 | 0.703 to 0.982 | 0.279 | 0.93 | 0.88 |
 
-![Reported correlation ranges](correlation-ranges.svg)
+The observed range was **58.2% narrower** for samples of 20 schools than for samples of five. The ten-school samples had the narrowest range. Ten draws at each size give too little evidence to pick an optimal sample size.
 
-## Grant analysis
+**Sensitivity check.** I removed one entire sample at a time and recomputed the range using the rounded chart labels. Leaving out the fourth five-school draw reduced the width from 0.67 to 0.23. That single draw explains much of the spread. The table above retains every draw.
 
-The source report describes lower grant participation among larger schools but higher average amounts among recipients. It reports a Pearson correlation of approximately 0.8–0.9 for samples of 20; the exact grant variable and calculation are not sufficiently documented to independently interpret that coefficient. Grant participation and conditional grant amounts should be analyzed separately.
+**Implication for staffing.** All 30 estimates were positive. Enrollment is a useful starting point for comparing schools. A staffing decision also needs information about grade levels, location and policy. The correlation alone cannot determine how many teachers a school needs.
 
-## Analytical approach
+## Are larger schools more likely to receive grants?
 
-- School-level UDISE Maharashtra records; enrollment and teacher data joined using a school pseudocode.
-- Source report describes filtering missing records and non-positive enrollment and teacher counts.
-- Compare correlations across repeated random samples of 5, 10 and 20.
-- Interpret grant participation separately from grant amounts and communicate uncertainty.
+![Grant receipt falls from 67% to 10% across school size groups, while mean amounts among grant users increase.](grant-receipt.svg)
 
-## Decision relevance
+Schools with fewer than 100 students had a grant receipt rate of **67%**, compared with **10%** in the 500+ group. Among schools using grants, mean receipts rose from **₹18,490** to **₹13,56,835** across those same groups. These figures answer different questions. An equity comparison would also need eligibility rules and spending per student.
 
-Staffing planners can use enrollment as an initial demand indicator, but should also consider school type, geography and administrative policy. Grant decisions should distinguish access to funding from the amount allocated. Correlation is not evidence of causation.
+## Run the analysis
 
-## Reproduce the portfolio figure
+Use Python 3.10 or newer. The scripts use only the standard library.
 
-Run `python summarize.py` using Python 3 from this directory. It reads the transcribed results CSV and prints correlation range widths. No external libraries are required.
+```bash
+git clone https://github.com/Shekharbejawada925/statistics-projects.git
+cd statistics-projects/week-05-sampling-variability
+python3 summarize.py
+python3 figures.py
+python3 -m unittest -v
+```
 
-## Evidence and limitations
+The first command after setup prints the summaries and sensitivity checks. The [figure script](figures.py) rebuilds both SVGs. The [eight tests](test_summarize.py) check the reported values, input validation and chart output.
 
-Source: Week 5 academic team report, submitted September 3, 2026, sections 5–6 (pp. 6–16). The methods section names Spearman rho, while the results table labels coefficients Pearson r; this case study preserves the results-table label rather than claiming the discrepancy is resolved. The source marks the grant hypothesis unsupported, although its reported positive coefficient makes that conclusion ambiguous. No raw dataset or original executable notebook was supplied, so original estimates and statistical significance have not been independently verified.
+## Data and methods
 
-## Portfolio attribution
+The original Week 5 team report (3 September 2026) describes matching enrollment and teacher records by school ID and excluding missing or nonpositive counts. This analysis starts with its published summaries. All three CSVs contain aggregate values.
 
-**Bejawada Shekhar** — documented responsibility for results, analysis, discussion and conclusions in the original collaborative assignment. Data preparation and original plots were collaborative work, not claimed as individual work. This portfolio summary and chart were prepared with AI assistance from the supplied report. No student IDs or contribution table are reproduced.
+| Input | Original source | What the code uses |
+|---|---|---|
+| [Sample correlations](sample_correlations.csv) | Figure 1, pp. 7–8 | Ten pairs of Pearson and Spearman coefficients per sample size, rounded to two decimals |
+| [Range endpoints](reported_results.csv) | Table 5, p. 12 | Three-decimal Pearson endpoints for maximum minus minimum |
+| [Grant summaries](grants.csv) | Figure 3, p. 11 | Percentages for all schools in each band and mean amounts in rupees among grant users |
+
+Pearson’s r describes the linear relationship. Spearman’s ρ compares ranks. The source method section names Spearman, the table reports Pearson, and the plots supply both. The range widths use the more precise table values. The medians and sensitivity check use the plot labels.
+
+The code reproduces the summaries, comparisons and charts from those inputs. The underlying school records and original notebook are outside this repository. The observed ranges are descriptive, and the study cannot establish causation. Grant bands follow the figure labels because the exact treatment of boundary values is unclear.
+
+## Portfolio contribution
+
+**Bejawada Shekhar** · I was responsible for results, analysis, discussion and conclusions in the original team assignment. This portfolio version adds the comparison of all 30 estimates, the sensitivity check, reproducible graphics and automated tests. I used ChatGPT to help prepare the code, figures and writing.
+
+[Back to the statistics portfolio](../README.md) · [GitHub profile](https://github.com/Shekharbejawada925)
